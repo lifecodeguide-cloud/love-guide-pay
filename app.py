@@ -158,7 +158,7 @@ def success():
 
 <script>
 setTimeout(function() {{
-    window.location.href = "https://t.me/LifeGuideVitaBot?start=paid_{user_id}";
+    window.location.href = "https://t.me/love_guide_bot?start=paid_{user_id}";
 
     setTimeout(function() {{
         if (window.Telegram && window.Telegram.WebApp) {{
