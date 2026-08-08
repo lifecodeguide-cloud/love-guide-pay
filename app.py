@@ -8,7 +8,7 @@ app = Flask(__name__)
 PAYPAL_CLIENT_ID = os.getenv("PAYPAL_CLIENT_ID")
 PAYPAL_SECRET = os.getenv("PAYPAL_SECRET")
 PAYPAL_API_BASE = "https://api-m.paypal.com"
-PRICE = "4.99"
+PRICE = "6.99"
 
 
 # ===== ГЛАВНАЯ СТРАНИЦА =====
