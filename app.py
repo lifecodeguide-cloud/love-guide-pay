@@ -32,10 +32,10 @@ def home():
 
 <body style="font-family:Arial; text-align:center; margin-top:50px;">
 
-<h1>Life Guide ✨</h1>
+<h1>Love Guide 💕</h1>
 <p style="font-size:20px;">
 Чтобы получить полный разбор,<br>
-оплатите доступ за <b>4.99 $</b>
+оплатите доступ за <b>6.99 $</b>
 </p>
 
 <div id="paypal-button-container"></div>
